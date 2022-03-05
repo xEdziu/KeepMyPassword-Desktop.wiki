@@ -1,4 +1,4 @@
-<p align="center"><img src="https://media.discordapp.net/attachments/494559020422791204/949703164452556830/Github_Repo_Card_-_Keep_My_Password_Desktop.png" alt="Github Repo Card" /></br><h1>Official wiki for KerpMyPassword-Desktop project</h1></p>
+<p align="center"><img src="https://media.discordapp.net/attachments/494559020422791204/949703164452556830/Github_Repo_Card_-_Keep_My_Password_Desktop.png" alt="Github Repo Card" /></br><h1>Official wiki for KeepMyPassword-Desktop project</h1></p>
 
 ## What is KeepMyPassword?
 
