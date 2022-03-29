@@ -1,5 +1,3 @@
-# Complete Guide for Translators
-
 ## I am looking for translators!
 
 If you enjoy using my application or would like to make your first contribution to someone else's project and you speak language, that is not yet included in KeepMyPassword for Desktop, keep on reading!
