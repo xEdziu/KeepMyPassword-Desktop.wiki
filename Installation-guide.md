@@ -24,6 +24,3 @@ Thanks to [@anjannair](https://github.com/anjannair) installing this app can be 
 ```shell
 wget -qO- https://raw.githubusercontent.com/xEdziu/KeepMyPassword-Desktop/main/linux-install.sh | bash
 ```
-
-### Note
-Unless I will find out what is wrong with my linux version of app, this method will not work!
