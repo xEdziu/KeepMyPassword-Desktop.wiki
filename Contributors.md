@@ -1,0 +1,22 @@
+Thanks go to these wonderful people who helped me with:
+
+# Examples, Bugs, Ideas, and Testing:
+<td align="center"><a href="http://troczewski.dev"><b>kamiloox</b></a><br>
+<td align="center"><a href="https://jakubprzybysz.netlify.app/"><b>Kuba Przybysz</b></a><br>
+<td align="center"><a href="https://github.com/Nehomex"><b>Pyka</b></a><br>
+<td align="center"><a href="https://github.com/zaxonspox"><b>zaxonspox</b></a><br>
+<td align="center"><a href="https://github.com/alozone"><b>alozone</b></a><br>
+<td align="center"><a href="https://github.com/anjannair"><b>anjannair</b></a><br>
+
+
+# Translations
+<td align="center"><a href="https://jakubprzybysz.netlify.app/"><b>Kuba Przybysz</b></a> - Polish translation<br>
+<td align="center"><a href="https://github.com/TheSuspect9702"><b>TheSuspect9702</b></a> - Polish translation<br>
+<td align="center"><a href="https://github.com/b5i"><b>Antoine Bollengier</b></a> - French translation<br>
+<td align="center"><a href="https://github.com/jds1g14"><b>Jesse da Silva</b></a> - Portuguese translation<br>
+<td align="center"><a href="https://github.com/aestallon"><b>Papp Szabolcs Bazil</b></a> - Hungarian translation<br>
+<td align="center"><a href="https://github.com/neeoll"><b>Noel Arias</b></a> - Spanish translation<br>
+<td align="center"><a href="https://github.com/sierra41"><b>Sierra</b></a> - Korean translation<br>
+<td align="center"><a href="https://github.com/realZachi"><b>realZachi</b></a> - German translation<br>
+<td align="center"><a href="https://github.com/anjannair"><b>anjannair</b></a> - Hindi Translation<br>
+<td align="center"><a href="https://github.com/Nacho321"><b>Nacho321</b></a> - Rest of Spanish translations<br>
