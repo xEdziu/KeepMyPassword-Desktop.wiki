@@ -18,5 +18,6 @@ Thanks go to these wonderful people who helped me with:
 <td align="center"><a href="https://github.com/neeoll"><b>Noel Arias</b></a> - Spanish translation<br>
 <td align="center"><a href="https://github.com/sierra41"><b>Sierra</b></a> - Korean translation<br>
 <td align="center"><a href="https://github.com/realZachi"><b>realZachi</b></a> - German translation<br>
+<td align="center"><a href="https://github.com/Gismo1337"><b>Sebastian Richter</b></a> - German translation<br>
 <td align="center"><a href="https://github.com/anjannair"><b>anjannair</b></a> - Hindi Translation<br>
 <td align="center"><a href="https://github.com/Nacho321"><b>Nacho321</b></a> - Rest of Spanish translations<br>
