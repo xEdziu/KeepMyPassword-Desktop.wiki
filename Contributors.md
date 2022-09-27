@@ -23,3 +23,4 @@ Thanks go to these wonderful people who helped me with:
 <td align="center"><a href="https://github.com/Nacho321"><b>Nacho321</b></a> - Rest of Spanish translations<br>
 <td align="center"><a href="https://github.com/VytenisKaj"><b>VytenisKaj</b></a> - Lithuanian translation<br>
 <td align="center"><a href="https://github.com/Vladutzu27"><b>Vlad-Andrei Medințu</b></a> - Romanian Translation<br>
+<td align="center"><a href="https://github.com/wildanfadh"><b>Wildan Fadhlulloh</b></a> - Indonesian Translation<br>
