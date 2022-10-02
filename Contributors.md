@@ -9,7 +9,7 @@ Thanks go to these wonderful people who helped me with:
 <td align="center"><a href="https://github.com/anjannair"><b>anjannair</b></a><br>
 <td align="center"><a href="https://github.com/Der-Zauberer"><b>Der-Zauberer</b></a><br>
 
-# Translations
+# Translations (Note: I will be adding every one contributor, but I don't have that much time to do that :D)
 <td align="center"><a href="https://jakubprzybysz.netlify.app/"><b>Kuba Przybysz</b></a> - Polish translation<br>
 <td align="center"><a href="https://github.com/TheSuspect9702"><b>TheSuspect9702</b></a> - Polish translation<br>
 <td align="center"><a href="https://github.com/b5i"><b>Antoine Bollengier</b></a> - French translation<br>
