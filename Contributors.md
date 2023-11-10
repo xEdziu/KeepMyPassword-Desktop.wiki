@@ -8,6 +8,7 @@ Thanks go to these wonderful people who helped me with:
 <td align="center"><a href="https://github.com/alozone"><b>alozone</b></a><br>
 <td align="center"><a href="https://github.com/anjannair"><b>anjannair</b></a><br>
 <td align="center"><a href="https://github.com/Der-Zauberer"><b>Der-Zauberer</b></a><br>
+<td align="center"><a href="https://github.com/hardaman"><b>Hardaman</b></a><br>
 
 # Translations (Note: I will be adding every one contributor, but I don't have that much time to do that :D)
 <td align="center"><a href="https://jakubprzybysz.netlify.app/"><b>Kuba Przybysz</b></a> - Polish translation<br>
