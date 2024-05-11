@@ -70,6 +70,6 @@ In order to create a new pull request, after commiting changes to your new trans
 
 ![image](https://user-images.githubusercontent.com/50357817/160561854-9e37a071-8700-4d57-871d-d9dc45ed67cf.png)
 
-And that's it! Congratulations, you have become a contributor for my project! You will be included in contributors panel in my project.
+And that's it! Congratulations, you have become a contributor for my project!
 
 Thank you very much!
